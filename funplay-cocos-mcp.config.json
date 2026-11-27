@@ -1,0 +1,27 @@
+{
+  "host": "127.0.0.1",
+  "port": 25795,
+  "portMode": "project",
+  "clientConfigEntries": {
+    "vscode": {
+      "serverName": "cocos-room-death11-9b7859",
+      "url": "http://127.0.0.1:25795/mcp/project/9b7859d3ff209c65f07d28fd/",
+      "configPath": "C:\\Users\\Jerry\\AppData\\Roaming\\Code\\User\\mcp.json",
+      "projectIdentity": "9b7859d3ff209c65f07d28fd"
+    }
+  },
+  "toolProfile": "full",
+  "enabledTools": [],
+  "disabledTools": [],
+  "enabledToolCategories": [],
+  "disabledToolCategories": [],
+  "enableSessions": true,
+  "enableConsoleLogging": true,
+  "executeJavascriptSafetyChecks": true,
+  "autostart": true,
+  "maxInteractionLogEntries": 50,
+  "lastClientTargetId": "vscode",
+  "activeToolProfileName": "",
+  "savedToolProfiles": [],
+  "language": "zh"
+}
